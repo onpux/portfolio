@@ -1,0 +1,102 @@
+{
+  "$schema": "./projects.schema.json",
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "responsive-web-design",
+      "title": "Responsive Web Design",
+      "area": "design",
+      "lifecycle": "active",
+      "diploma": {"name": "Responsive Web Design", "url": "https://www.freecodecamp.org/certification/onpux/responsive-web-design"},
+      "repository": {"owner": "onpux", "name": "responsive_web_design", "url": "https://github.com/onpux/responsive_web_design"},
+      "demo": {"url": "https://onpux.github.io/responsive_web_design/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/responsive_web_design#readme", "securityUrl": "https://github.com/onpux/responsive_web_design/security/policy"},
+      "securityControls": [{"id": "csp-meta", "status": "pending", "evidence": []}],
+      "limitations": ["La validación funcional completa sigue pendiente."]
+    },
+    {
+      "id": "javascript-algorithms",
+      "title": "JavaScript Algorithms and Data Structures",
+      "area": "algorithms",
+      "lifecycle": "active",
+      "diploma": {"name": "JavaScript Algorithms and Data Structures", "url": "https://www.freecodecamp.org/certification/onpux/javascript-algorithms-and-data-structures-v8"},
+      "repository": {"owner": "onpux", "name": "legacy-javascript-algorithms-and-data-structures-v8", "url": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8"},
+      "demo": {"url": "https://onpux.github.io/legacy-javascript-algorithms-and-data-structures-v8/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8#readme", "securityUrl": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8/security/policy"},
+      "securityControls": [{"id": "query-resource-limits", "status": "pending", "evidence": []}],
+      "limitations": ["El resultado remoto de CI del commit actual todavía no está verde."]
+    },
+    {
+      "id": "front-end-libraries",
+      "title": "Front End Development Libraries",
+      "area": "frontend",
+      "lifecycle": "active",
+      "diploma": {"name": "Front End Development Libraries", "url": "https://www.freecodecamp.org/certification/onpux/front-end-development-libraries"},
+      "repository": {"owner": "onpux", "name": "front-end-development-libraries", "url": "https://github.com/onpux/front-end-development-libraries"},
+      "demo": {"url": "https://onpux.github.io/front-end-development-libraries/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/front-end-development-libraries#readme", "securityUrl": "https://github.com/onpux/front-end-development-libraries/security/policy"},
+      "securityControls": [{"id": "markdown-xss-regression", "status": "pending", "evidence": []}],
+      "limitations": ["El merge y el CI remoto siguen pendientes de aprobación."]
+    },
+    {
+      "id": "data-visualization",
+      "title": "Data Visualization",
+      "area": "data",
+      "lifecycle": "flagship",
+      "diploma": {"name": "Data Visualization", "url": "https://www.freecodecamp.org/certification/onpux/data-visualization"},
+      "repository": {"owner": "onpux", "name": "Data-Visualization-D3.js-JSON-", "url": "https://github.com/onpux/Data-Visualization-D3.js-JSON-"},
+      "demo": {"url": "https://onpux.github.io/Data-Visualization-D3.js-JSON-/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/Data-Visualization-D3.js-JSON-#readme", "securityUrl": "https://github.com/onpux/Data-Visualization-D3.js-JSON-/security/policy"},
+      "securityControls": [{"id": "d3-local-or-sri", "status": "pending", "evidence": []}, {"id": "dataset-license", "status": "pending", "evidence": []}],
+      "limitations": ["El PR de CDN permanece pendiente de validación en red normal."]
+    },
+    {
+      "id": "scientific-computing",
+      "title": "Scientific Computing with Python",
+      "area": "algorithms",
+      "lifecycle": "active",
+      "diploma": {"name": "Scientific Computing with Python", "url": "https://www.freecodecamp.org/certification/onpux/scientific-computing-with-python-v7"},
+      "repository": {"owner": "onpux", "name": "Scientific-Computing-with-Python", "url": "https://github.com/onpux/Scientific-Computing-with-Python"},
+      "demo": {"url": "https://onpux.github.io/Scientific-Computing-with-Python/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/Scientific-Computing-with-Python#readme", "securityUrl": "https://github.com/onpux/Scientific-Computing-with-Python/security/policy"},
+      "securityControls": [{"id": "d3-local-or-sri", "status": "pending", "evidence": []}, {"id": "iris-license", "status": "pending", "evidence": []}],
+      "limitations": ["La licencia del conjunto Iris todavía no quedó verificada."]
+    },
+    {
+      "id": "data-analysis",
+      "title": "Data Analysis with Python",
+      "area": "data",
+      "lifecycle": "active",
+      "diploma": {"name": "Data Analysis with Python", "url": "https://www.freecodecamp.org/certification/onpux/data-analysis-with-python-v7"},
+      "repository": {"owner": "onpux", "name": "Data_Analysis_with_Python", "url": "https://github.com/onpux/Data_Analysis_with_Python"},
+      "demo": {"url": "https://onpux.github.io/Data_Analysis_with_Python/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/Data_Analysis_with_Python#readme", "securityUrl": "https://github.com/onpux/Data_Analysis_with_Python/security/policy"},
+      "securityControls": [{"id": "static-html-security", "status": "pending", "evidence": []}],
+      "limitations": ["Las tres pruebas actuales son verificaciones estáticas, no pruebas funcionales."]
+    },
+    {
+      "id": "machine-learning",
+      "title": "Machine Learning with Python",
+      "area": "data",
+      "lifecycle": "flagship",
+      "diploma": {"name": "Machine Learning with Python", "url": "https://www.freecodecamp.org/certification/onpux/machine-learning-with-python-v7"},
+      "repository": {"owner": "onpux", "name": "Machine-Learning-with-Python", "url": "https://github.com/onpux/Machine-Learning-with-Python"},
+      "demo": {"url": "https://onpux.github.io/Machine-Learning-with-Python/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/Machine-Learning-with-Python#readme", "securityUrl": "https://github.com/onpux/Machine-Learning-with-Python/security/policy"},
+      "securityControls": [{"id": "static-html-security", "status": "pending", "evidence": []}],
+      "limitations": ["Las tres pruebas actuales no verifican interacción ni métricas funcionales."]
+    },
+    {
+      "id": "college-algebra",
+      "title": "College Algebra with Python",
+      "area": "algorithms",
+      "lifecycle": "active",
+      "diploma": {"name": "College Algebra with Python", "url": "https://www.freecodecamp.org/certification/onpux/college-algebra-with-python-v8"},
+      "repository": {"owner": "onpux", "name": "College-Algebra-with-Python", "url": "https://github.com/onpux/College-Algebra-with-Python"},
+      "demo": {"url": "https://onpux.github.io/College-Algebra-with-Python/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/College-Algebra-with-Python#readme", "securityUrl": "https://github.com/onpux/College-Algebra-with-Python/security/policy"},
+      "securityControls": [{"id": "chartjs-cdn-sri", "status": "pending", "evidence": []}],
+      "limitations": ["La carga en navegador y el cálculo de ecuaciones todavía no tienen validación end-to-end."]
+    }
+  ]
+}
