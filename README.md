@@ -11,6 +11,16 @@ verificados sin evidencia.
 - Manifiesto y esquema JSON con validación HTTPS.
 - Evidencias de CI, pruebas, commits o revisión manual.
 
+## Alcance editorial
+
+El manifiesto muestra ocho diplomas principales. Los repositorios duplicados o
+experimentales se tratan como registro separado: el nuevo `vacio`/base segura
+es `template`; `skills-getting-started-with-github-copilot` es `exercise`;
+`evidencia-git-sena` y las variantes antiguas de Front-End/JavaScript son
+`archive` hasta que se verifiquen diferencias únicas y se tome una decisión de
+consolidación. Aún no se marcan como verificados ni se agregan demoliciones
+sin evidencia.
+
 ## Validación local
 
 ```bash

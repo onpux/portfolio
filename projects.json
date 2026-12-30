@@ -97,6 +97,66 @@
       "documentation": {"readmeUrl": "https://github.com/onpux/College-Algebra-with-Python#readme", "securityUrl": "https://github.com/onpux/College-Algebra-with-Python/security/policy"},
       "securityControls": [{"id": "chartjs-cdn-sri", "status": "pending", "evidence": []}],
       "limitations": ["La carga en navegador y el cálculo de ecuaciones todavía no tienen validación end-to-end."]
+    },
+    {
+      "id": "skills-exercise",
+      "title": "Getting Started with GitHub Copilot",
+      "area": "algorithms",
+      "lifecycle": "exercise",
+      "diploma": {"name": "Ejercicio oficial de GitHub Skills", "url": "https://github.com/skills/getting-started-with-github-copilot"},
+      "repository": {"owner": "onpux", "name": "skills-getting-started-with-github-copilot", "url": "https://github.com/onpux/skills-getting-started-with-github-copilot"},
+      "demo": {"url": "https://github.com/onpux/skills-getting-started-with-github-copilot", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/skills-getting-started-with-github-copilot#readme", "securityUrl": "https://github.com/onpux/skills-getting-started-with-github-copilot/security/policy"},
+      "securityControls": [{"id": "skills-exercise-workflows", "status": "pending", "evidence": []}],
+      "limitations": ["No se reformulan los workflows oficiales del ejercicio."]
+    },
+    {
+      "id": "vacio-template",
+      "title": "Vacio: base segura de demos",
+      "area": "frontend",
+      "lifecycle": "template",
+      "diploma": {"name": "Plantilla interna", "url": "https://github.com/onpux/vacio"},
+      "repository": {"owner": "onpux", "name": "vacio", "url": "https://github.com/onpux/vacio"},
+      "demo": {"url": "https://onpux.github.io/vacio/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/vacio#readme", "securityUrl": "https://github.com/onpux/vacio/blob/main/SECURITY.md"},
+      "securityControls": [{"id": "vendored-chartjs", "status": "pending", "evidence": []}],
+      "limitations": ["El PR de consolidación todavía no está aprobado."]
+    },
+    {
+      "id": "git-evidence",
+      "title": "Evidencia Git SENA",
+      "area": "algorithms",
+      "lifecycle": "archive",
+      "diploma": {"name": "Evidencia de formación Git", "url": "https://github.com/onpux/evidencia-git-sena"},
+      "repository": {"owner": "onpux", "name": "evidencia-git-sena", "url": "https://github.com/onpux/evidencia-git-sena"},
+      "demo": {"url": "https://onpux.github.io/evidencia-git-sena/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/evidencia-git-sena#readme", "securityUrl": "https://github.com/onpux/evidencia-git-sena/security/policy"},
+      "securityControls": [{"id": "archive-review", "status": "pending", "evidence": []}],
+      "limitations": ["Archivado provisional hasta confirmar si contiene contenido único."]
+    },
+    {
+      "id": "front-end-libraries-v8",
+      "title": "Front End Development Libraries V8",
+      "area": "frontend",
+      "lifecycle": "archive",
+      "diploma": {"name": "Diploma alternativo de front-end", "url": "https://github.com/onpux/Front-End-Development-Libraries-V8"},
+      "repository": {"owner": "onpux", "name": "Front-End-Development-Libraries-V8", "url": "https://github.com/onpux/Front-End-Development-Libraries-V8"},
+      "demo": {"url": "https://onpux.github.io/Front-End-Development-Libraries-V8/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/Front-End-Development-Libraries-V8#readme", "securityUrl": "https://github.com/onpux/Front-End-Development-Libraries-V8/security/policy"},
+      "securityControls": [{"id": "duplicate-consolidation", "status": "pending", "evidence": []}],
+      "limitations": ["Duplicado candidato a archivo o consolidación."]
+    },
+    {
+      "id": "javascript-algorithms-duplicate",
+      "title": "JavaScript Algorithms and Data Structures - Legacy",
+      "area": "algorithms",
+      "lifecycle": "archive",
+      "diploma": {"name": "Versión legacy de JavaScript Algorithms", "url": "https://github.com/onpux/JavaScript-Algorithms-and-Data-Structures"},
+      "repository": {"owner": "onpux", "name": "JavaScript-Algorithms-and-Data-Structures", "url": "https://github.com/onpux/JavaScript-Algorithms-and-Data-Structures"},
+      "demo": {"url": "https://onpux.github.io/JavaScript-Algorithms-and-Data-Structures/", "status": "pending"},
+      "documentation": {"readmeUrl": "https://github.com/onpux/JavaScript-Algorithms-and-Data-Structures#readme", "securityUrl": "https://github.com/onpux/JavaScript-Algorithms-and-Data-Structures/security/policy"},
+      "securityControls": [{"id": "duplicate-consolidation", "status": "pending", "evidence": []}],
+      "limitations": ["Versión duplicada candidata a archivo o consolidación."]
     }
   ]
 }
