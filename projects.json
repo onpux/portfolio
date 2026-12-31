@@ -30,8 +30,15 @@
       "repository": {"owner": "onpux", "name": "legacy-javascript-algorithms-and-data-structures-v8", "url": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8"},
       "demo": {"url": "https://onpux.github.io/legacy-javascript-algorithms-and-data-structures-v8/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8#readme", "securityUrl": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8/security/policy"},
-      "securityControls": [{"id": "query-resource-limits", "status": "pending", "evidence": []}],
-      "limitations": ["No se pudo consultar el repositorio ni verificar un SHA de main o un run verde de CI."]
+      "securityControls": [{
+        "id": "query-resource-limits",
+        "status": "verified",
+        "evidence": [
+          {"type": "test", "sha": "a9b92eecf63d4e2857a761f81c2eede594476fca", "url": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8/blob/a9b92eecf63d4e2857a761f81c2eede594476fca/tests/query-parser.test.js", "checkedAt": "2026-12-31"},
+          {"type": "ci", "sha": "a9b92eecf63d4e2857a761f81c2eede594476fca", "url": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8/actions/runs/52872276955", "checkedAt": "2026-12-31"}
+        ]
+      }],
+      "limitations": ["El playground declarativo todavía requiere validación end-to-end en navegador."]
     },
     {
       "id": "front-end-libraries",
