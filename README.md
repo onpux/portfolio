@@ -1,89 +1,51 @@
-# Personal Portfolio – Jesús Antonio Marulanda Mariño
+# Portfolio hub
 
-Welcome to my personal portfolio website. This project is a showcase of my journey as a self-taught web developer specializing in front-end technologies, data analysis, and Python programming. It aims to present my technical competencies, certifications, and ongoing projects in a clean, organized, and accessible manner.
+Índice editorial de los diplomas y repositorios de onpux. El sitio usa
+`projects.json` como fuente de datos y no presenta métricas ni estados como
+verificados sin evidencia.
 
-## 📌 Overview
+## Contenido
 
-This portfolio is designed to:
+- Mapa diploma -> repositorio -> demo -> README/SECURITY.
+- Filtros por teclado para áreas de front-end, algoritmos, datos y diseño.
+- Manifiesto y esquema JSON con validación HTTPS.
+- Evidencias de CI, pruebas, commits o revisión manual.
 
-- Present my **skills and certifications** obtained through the FreeCodeCamp curriculum.
-- Highlight the **technologies** I work with, including React, Python, and JavaScript.
-- Share a selection of **projects** that demonstrate my practical application of these skills.
-- Offer visitors an easy way to **contact me** for collaboration, freelance opportunities, or hiring.
+## Alcance editorial
 
-## 🌐 Technologies Used
+El manifiesto muestra ocho diplomas principales. Los repositorios duplicados o
+experimentales se tratan como registro separado: el nuevo `vacio`/base segura
+es `template`; `skills-getting-started-with-github-copilot` es `exercise`;
+`evidencia-git-sena` y las variantes antiguas de Front-End/JavaScript son
+`archive` hasta que se verifiquen diferencias únicas y se tome una decisión de
+consolidación. Aún no se marcan como verificados ni se agregan demoliciones
+sin evidencia.
 
-- **HTML5** and **CSS3** for structure and styling.
-- **Responsive Web Design** techniques (Flexbox, Grid).
-- **JavaScript ES6+** for interactivity.
-- **React** (referenced in certification, not yet used in this version).
-- **D3.js** for data visualization (project placeholder).
-- **Python** and related libraries (certifications only).
-- **Google Fonts** (Roboto).
-- **Formspree** for contact form submission.
+## Validación local
 
-## 📂 Structure
+```bash
+python3 -m unittest discover -s tests -v
+python3 validate_manifest.py
+python3 -m json.tool projects.json >/dev/null
+node --check designer_cv.js
+```
 
-The webpage is divided into the following sections:
+## Seguridad
 
-### 1. **Header**
-- Welcomes visitors with a brief description of my skills.
+La página incluye una CSP mediante `<meta>`:
 
-### 2. **About Me**
-- Introduces who I am, my journey into programming, and what I'm looking for professionally.
+```text
+default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self';
+object-src 'none'; base-uri 'self'; form-action 'self'
+```
 
-### 3. **Certifications**
-- Lists all FreeCodeCamp certifications earned:
-  - Responsive Web Design
-  - JavaScript Algorithms and Data Structures
-  - Front-End Development Libraries
-  - Data Visualization
-  - Scientific Computing with Python
-  - Data Analysis with Python
-  - Machine Learning with Python
-  - College Algebra with Python
+`<meta>` ayuda a bloquear recursos externos, scripts inline, objetos y la carga
+de URLs no relativas a este origen. GitHub Pages no permite configurar
+cabeceras arbitrarias desde el repositorio: no se puede añadir
+`frame-ancestors` ni garantías HSTS desde el `<meta>`. Estas protecciones
+dependen de la configuración del alojamiento o de una plataforma que entregue
+cabeceras HTTP. Consulta `SECURITY.md`.
 
-Each certification links to its official FreeCodeCamp URL.
+## Licencia
 
-### 4. **Projects**
-- Currently placeholder text for featured projects.
-- Projects will include tools, visualizations, or small web applications.
-
-### 5. **Contact**
-- Includes a contact form integrated via [Formspree](https://formspree.io/).
-- Provides direct links for email, WhatsApp, and my online résumé.
-
-### 6. **Back to Top Button**
-- Improves user experience through quick page navigation.
-
-## 📄 How to Use
-
-You can open `index.html` directly in your browser or deploy the project to any static site host such as:
-
-- GitHub Pages
-- Netlify
-- Vercel
-
-To edit the styles, modify `styles.css`.
-
-## 📬 Contact Information
-
-- 📧 Email: [onputrevor1@gmail.com](mailto:onputrevor1@gmail.com)
-- 📱 WhatsApp: [+57 3204325745](https://wa.me/573204325745)
-- 📄 Résumé: [Google Docs Link](https://docs.google.com/document/d/1k7dpEhKTljHOZIuPq3b_zqWL_hQF2lhpY-Y9CdcFgcQ/edit?usp=sharing)
-
-## 🚀 Future Improvements
-
-- Add interactive React-based components.
-- Integrate data visualizations built with D3.js or Plotly.
-- Improve project filtering and presentation.
-- Add multi-language support (English and Spanish).
-- Host contact form with custom backend or secure serverless function.
-
-## ✅ License
-
-This project is free to use for educational and portfolio purposes. For commercial or extended use, please contact me directly.
-
----
-
-Thank you for visiting my portfolio!
+MIT. Consulta [LICENSE](LICENSE).

@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://onpux.github.io/portfolio/projects.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "schemaVersion", "projects"],
+  "properties": {
+    "$schema": {"type": "string", "const": "./projects.schema.json"},
+    "schemaVersion": {"type": "integer", "const": 1},
+    "projects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/project"}
+    }
+  },
+  "$defs": {
+    "httpsUrl": {"type": "string", "pattern": "^https://"},
+    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "sha": {"type": "string", "pattern": "^[0-9a-fA-F]{7,64}$"},
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "sha", "url", "checkedAt"],
+      "properties": {
+        "type": {"enum": ["ci", "test", "commit", "manual"]},
+        "sha": {"$ref": "#/$defs/sha"},
+        "url": {"$ref": "#/$defs/httpsUrl"},
+        "checkedAt": {"$ref": "#/$defs/date"}
+      }
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "area", "lifecycle", "diploma", "repository", "demo", "documentation", "securityControls", "limitations"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+        "title": {"type": "string", "minLength": 1},
+        "area": {"enum": ["frontend", "algorithms", "data", "design"]},
+        "lifecycle": {"enum": ["flagship", "active", "archive", "template", "exercise"]},
+        "diploma": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "url"],
+          "properties": {"name": {"type": "string"}, "url": {"$ref": "#/$defs/httpsUrl"}}
+        },
+        "repository": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["owner", "name", "url"],
+          "properties": {"owner": {"type": "string"}, "name": {"type": "string"}, "url": {"$ref": "#/$defs/httpsUrl"}}
+        },
+        "demo": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url", "status"],
+          "properties": {"url": {"$ref": "#/$defs/httpsUrl"}, "status": {"enum": ["pending", "available", "limited"]}}
+        },
+        "documentation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["readmeUrl", "securityUrl"],
+          "properties": {"readmeUrl": {"$ref": "#/$defs/httpsUrl"}, "securityUrl": {"$ref": "#/$defs/httpsUrl"}}
+        },
+        "securityControls": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "status", "evidence"],
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "status": {"enum": ["pending", "verified", "failed"]},
+              "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence"}}
+            }
+          }
+        },
+        "limitations": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}
