@@ -45,3 +45,7 @@ cabeceras arbitrarias desde el repositorio: no se puede añadir
 `frame-ancestors` ni garantías HSTS desde el `<meta>`. Estas protecciones
 dependen de la configuración del alojamiento o de una plataforma que entregue
 cabeceras HTTP. Consulta `SECURITY.md`.
+
+## Licencia
+
+MIT. Consulta [LICENSE](LICENSE).
