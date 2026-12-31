@@ -138,8 +138,15 @@
       "repository": {"owner": "onpux", "name": "Machine-Learning-with-Python", "url": "https://github.com/onpux/Machine-Learning-with-Python"},
       "demo": {"url": "https://onpux.github.io/Machine-Learning-with-Python/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/Machine-Learning-with-Python#readme", "securityUrl": "https://github.com/onpux/Machine-Learning-with-Python/security/policy"},
-      "securityControls": [{"id": "static-html-security", "status": "pending", "evidence": []}],
-      "limitations": ["Las tres pruebas actuales no verifican interacción ni métricas funcionales."]
+      "securityControls": [{
+        "id": "static-html-security",
+        "status": "verified",
+        "evidence": [
+          {"type": "test", "sha": "4ab33d45971a42c40895c165bf6921e8befa7d49", "url": "https://github.com/onpux/Machine-Learning-with-Python/blob/4ab33d45971a42c40895c165bf6921e8befa7d49/tests/test_metrics.py", "checkedAt": "2026-12-31"},
+          {"type": "ci", "sha": "4ab33d45971a42c40895c165bf6921e8befa7d49", "url": "https://github.com/onpux/Machine-Learning-with-Python/actions/runs/52872416812", "checkedAt": "2026-12-31"}
+        ]
+      }],
+      "limitations": ["La interacción del laboratorio en navegador todavía no tiene pruebas end-to-end."]
     },
     {
       "id": "college-algebra",
@@ -151,9 +158,11 @@
       "demo": {"url": "https://onpux.github.io/College-Algebra-with-Python/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/College-Algebra-with-Python#readme", "securityUrl": "https://github.com/onpux/College-Algebra-with-Python/security/policy"},
       "securityControls": [{
-        "id": "chartjs-cdn-sri",
+        "id": "ast-parser-svg",
         "status": "verified",
         "evidence": [
+          {"type": "commit", "sha": "c56e6b5429d3e79d7909d479324844fef2882066", "url": "https://github.com/onpux/College-Algebra-with-Python/blob/c56e6b5429d3e79d7909d479324844fef2882066/algebra_app.js", "checkedAt": "2026-12-31"},
+          {"type": "test", "sha": "c56e6b5429d3e79d7909d479324844fef2882066", "url": "https://github.com/onpux/College-Algebra-with-Python/blob/c56e6b5429d3e79d7909d479324844fef2882066/tests/test_algebra.js", "checkedAt": "2026-12-31"},
           {"type": "test", "sha": "c56e6b5429d3e79d7909d479324844fef2882066", "url": "https://github.com/onpux/College-Algebra-with-Python/blob/c56e6b5429d3e79d7909d479324844fef2882066/tests/test_security.py", "checkedAt": "2026-12-31"},
           {"type": "ci", "sha": "c56e6b5429d3e79d7909d479324844fef2882066", "url": "https://github.com/onpux/College-Algebra-with-Python/actions/runs/52872389428", "checkedAt": "2026-12-31"}
         ]
