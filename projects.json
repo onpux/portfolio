@@ -11,7 +11,14 @@
       "repository": {"owner": "onpux", "name": "responsive_web_design", "url": "https://github.com/onpux/responsive_web_design"},
       "demo": {"url": "https://onpux.github.io/responsive_web_design/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/responsive_web_design#readme", "securityUrl": "https://github.com/onpux/responsive_web_design/security/policy"},
-      "securityControls": [{"id": "csp-meta", "status": "pending", "evidence": []}],
+      "securityControls": [{
+        "id": "csp-meta",
+        "status": "verified",
+        "evidence": [
+          {"type": "test", "sha": "4042e0d6738476c26275575c977636d451a755f6", "url": "https://github.com/onpux/responsive_web_design/blob/4042e0d6738476c26275575c977636d451a755f6/tests/test_security.py", "checkedAt": "2026-12-31"},
+          {"type": "ci", "sha": "4042e0d6738476c26275575c977636d451a755f6", "url": "https://github.com/onpux/responsive_web_design/actions/runs/52872510423", "checkedAt": "2026-12-31"}
+        ]
+      }],
       "limitations": ["La validación funcional completa sigue pendiente."]
     },
     {
@@ -24,7 +31,7 @@
       "demo": {"url": "https://onpux.github.io/legacy-javascript-algorithms-and-data-structures-v8/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8#readme", "securityUrl": "https://github.com/onpux/legacy-javascript-algorithms-and-data-structures-v8/security/policy"},
       "securityControls": [{"id": "query-resource-limits", "status": "pending", "evidence": []}],
-      "limitations": ["El resultado remoto de CI del commit actual todavía no está verde."]
+      "limitations": ["No se pudo consultar el repositorio ni verificar un SHA de main o un run verde de CI."]
     },
     {
       "id": "front-end-libraries",
@@ -35,8 +42,15 @@
       "repository": {"owner": "onpux", "name": "front-end-development-libraries", "url": "https://github.com/onpux/front-end-development-libraries"},
       "demo": {"url": "https://onpux.github.io/front-end-development-libraries/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/front-end-development-libraries#readme", "securityUrl": "https://github.com/onpux/front-end-development-libraries/security/policy"},
-      "securityControls": [{"id": "markdown-xss-regression", "status": "pending", "evidence": []}],
-      "limitations": ["El merge y el CI remoto siguen pendientes de aprobación."]
+      "securityControls": [{
+        "id": "markdown-xss-regression",
+        "status": "verified",
+        "evidence": [
+          {"type": "test", "sha": "6bad687d18c92a4ad900f04fb674f163f70ea9ab", "url": "https://github.com/onpux/front-end-development-libraries/blob/6bad687d18c92a4ad900f04fb674f163f70ea9ab/src/utils/sanitizeMarkdown.test.js", "checkedAt": "2026-12-31"},
+          {"type": "ci", "sha": "6bad687d18c92a4ad900f04fb674f163f70ea9ab", "url": "https://github.com/onpux/front-end-development-libraries/actions/runs/52872197046", "checkedAt": "2026-12-31"}
+        ]
+      }],
+      "limitations": ["La validación funcional completa de la vista previa en navegador sigue pendiente."]
     },
     {
       "id": "data-visualization",
@@ -47,8 +61,25 @@
       "repository": {"owner": "onpux", "name": "Data-Visualization-D3.js-JSON-", "url": "https://github.com/onpux/Data-Visualization-D3.js-JSON-"},
       "demo": {"url": "https://onpux.github.io/Data-Visualization-D3.js-JSON-/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/Data-Visualization-D3.js-JSON-#readme", "securityUrl": "https://github.com/onpux/Data-Visualization-D3.js-JSON-/security/policy"},
-      "securityControls": [{"id": "d3-local-or-sri", "status": "pending", "evidence": []}, {"id": "dataset-license", "status": "pending", "evidence": []}],
-      "limitations": ["El PR de CDN permanece pendiente de validación en red normal."]
+      "securityControls": [
+        {
+          "id": "d3-local-or-sri",
+          "status": "verified",
+          "evidence": [
+            {"type": "test", "sha": "bf1b27bb44d124c24070ad88afb207556767fc72", "url": "https://github.com/onpux/Data-Visualization-D3.js-JSON-/blob/bf1b27bb44d124c24070ad88afb207556767fc72/tests/test_phase2_security.py", "checkedAt": "2026-12-31"},
+            {"type": "ci", "sha": "bf1b27bb44d124c24070ad88afb207556767fc72", "url": "https://github.com/onpux/Data-Visualization-D3.js-JSON-/actions/runs/52872445621", "checkedAt": "2026-12-31"}
+          ]
+        },
+        {
+          "id": "dataset-license",
+          "status": "verified",
+          "evidence": [
+            {"type": "test", "sha": "bf1b27bb44d124c24070ad88afb207556767fc72", "url": "https://github.com/onpux/Data-Visualization-D3.js-JSON-/blob/bf1b27bb44d124c24070ad88afb207556767fc72/tests/test_phase2_security.py", "checkedAt": "2026-12-31"},
+            {"type": "ci", "sha": "bf1b27bb44d124c24070ad88afb207556767fc72", "url": "https://github.com/onpux/Data-Visualization-D3.js-JSON-/actions/runs/52872445621", "checkedAt": "2026-12-31"}
+          ]
+        }
+      ],
+      "limitations": ["Los datos publicados son sintéticos y no representan resultados comerciales oficiales."]
     },
     {
       "id": "scientific-computing",
@@ -59,7 +90,17 @@
       "repository": {"owner": "onpux", "name": "Scientific-Computing-with-Python", "url": "https://github.com/onpux/Scientific-Computing-with-Python"},
       "demo": {"url": "https://onpux.github.io/Scientific-Computing-with-Python/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/Scientific-Computing-with-Python#readme", "securityUrl": "https://github.com/onpux/Scientific-Computing-with-Python/security/policy"},
-      "securityControls": [{"id": "d3-local-or-sri", "status": "pending", "evidence": []}, {"id": "iris-license", "status": "pending", "evidence": []}],
+      "securityControls": [
+        {
+          "id": "d3-local-or-sri",
+          "status": "verified",
+          "evidence": [
+            {"type": "test", "sha": "677585981f887ff7150788eb68068576c338716b", "url": "https://github.com/onpux/Scientific-Computing-with-Python/blob/677585981f887ff7150788eb68068576c338716b/tests/test_phase2_security.py", "checkedAt": "2026-12-31"},
+            {"type": "ci", "sha": "677585981f887ff7150788eb68068576c338716b", "url": "https://github.com/onpux/Scientific-Computing-with-Python/actions/runs/52872218078", "checkedAt": "2026-12-31"}
+          ]
+        },
+        {"id": "iris-license", "status": "pending", "evidence": []}
+      ],
       "limitations": ["La licencia del conjunto Iris todavía no quedó verificada."]
     },
     {
@@ -71,8 +112,15 @@
       "repository": {"owner": "onpux", "name": "Data_Analysis_with_Python", "url": "https://github.com/onpux/Data_Analysis_with_Python"},
       "demo": {"url": "https://onpux.github.io/Data_Analysis_with_Python/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/Data_Analysis_with_Python#readme", "securityUrl": "https://github.com/onpux/Data_Analysis_with_Python/security/policy"},
-      "securityControls": [{"id": "static-html-security", "status": "pending", "evidence": []}],
-      "limitations": ["Las tres pruebas actuales son verificaciones estáticas, no pruebas funcionales."]
+      "securityControls": [{
+        "id": "static-html-security",
+        "status": "verified",
+        "evidence": [
+          {"type": "test", "sha": "3bb22279d418ab0361491d94a04e26ce9e940254", "url": "https://github.com/onpux/Data_Analysis_with_Python/blob/3bb22279d418ab0361491d94a04e26ce9e940254/tests/test_security.py", "checkedAt": "2026-12-31"},
+          {"type": "ci", "sha": "3bb22279d418ab0361491d94a04e26ce9e940254", "url": "https://github.com/onpux/Data_Analysis_with_Python/actions/runs/52872354551", "checkedAt": "2026-12-31"}
+        ]
+      }],
+      "limitations": ["La integración visual completa de los flujos de análisis todavía no tiene pruebas end-to-end en navegador."]
     },
     {
       "id": "machine-learning",
@@ -95,7 +143,14 @@
       "repository": {"owner": "onpux", "name": "College-Algebra-with-Python", "url": "https://github.com/onpux/College-Algebra-with-Python"},
       "demo": {"url": "https://onpux.github.io/College-Algebra-with-Python/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/College-Algebra-with-Python#readme", "securityUrl": "https://github.com/onpux/College-Algebra-with-Python/security/policy"},
-      "securityControls": [{"id": "chartjs-cdn-sri", "status": "pending", "evidence": []}],
+      "securityControls": [{
+        "id": "chartjs-cdn-sri",
+        "status": "verified",
+        "evidence": [
+          {"type": "test", "sha": "c56e6b5429d3e79d7909d479324844fef2882066", "url": "https://github.com/onpux/College-Algebra-with-Python/blob/c56e6b5429d3e79d7909d479324844fef2882066/tests/test_security.py", "checkedAt": "2026-12-31"},
+          {"type": "ci", "sha": "c56e6b5429d3e79d7909d479324844fef2882066", "url": "https://github.com/onpux/College-Algebra-with-Python/actions/runs/52872389428", "checkedAt": "2026-12-31"}
+        ]
+      }],
       "limitations": ["La carga en navegador y el cálculo de ecuaciones todavía no tienen validación end-to-end."]
     },
     {
@@ -119,8 +174,15 @@
       "repository": {"owner": "onpux", "name": "vacio", "url": "https://github.com/onpux/vacio"},
       "demo": {"url": "https://onpux.github.io/vacio/", "status": "pending"},
       "documentation": {"readmeUrl": "https://github.com/onpux/vacio#readme", "securityUrl": "https://github.com/onpux/vacio/blob/main/SECURITY.md"},
-      "securityControls": [{"id": "vendored-chartjs", "status": "pending", "evidence": []}],
-      "limitations": ["El PR de consolidación todavía no está aprobado."]
+      "securityControls": [{
+        "id": "vendored-chartjs",
+        "status": "verified",
+        "evidence": [
+          {"type": "test", "sha": "97bbcb56b75805d9fa575864a447a9189ffdbbde", "url": "https://github.com/onpux/vacio/blob/97bbcb56b75805d9fa575864a447a9189ffdbbde/tests/test_static_security.py", "checkedAt": "2026-12-31"},
+          {"type": "ci", "sha": "97bbcb56b75805d9fa575864a447a9189ffdbbde", "url": "https://github.com/onpux/vacio/actions/runs/52872250972", "checkedAt": "2026-12-31"}
+        ]
+      }],
+      "limitations": ["La plantilla requiere validación funcional al integrarla en demos consumidoras."]
     },
     {
       "id": "git-evidence",
